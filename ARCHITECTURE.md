@@ -11,7 +11,7 @@
 
 ## 1. 一句话定位
 
-**一款以隐私为第一优先、数据纯本地的 Android 浏览器**。渲染内核用 Mozilla GeckoView（158）；
+**一款以隐私为第一优先、数据纯本地的 Android 浏览器**。渲染内核用 Mozilla GeckoView（162）；
 业务逻辑可选走纯 Kotlin 或 Rust（JNI 桥）两条实现，由构建 flavor 选择。
 
 ## 2. 仓库结构
@@ -45,7 +45,7 @@
 ├───────────────────────────────────────────────┤
 │ 扩展/更新  extension/ · update/                │
 ├───────────────────────────────────────────────┤
-│ 内核层  GeckoView 158（libxul.so，独立进程）    │  Mozilla MPL 2.0
+│ 内核层  GeckoView 162（libxul.so，独立进程）    │  Mozilla MPL 2.0
 └───────────────────────────────────────────────┘
         ↑ core flavor 决定业务逻辑的**实现语言**（Kotlin / Rust-JNI）
 ```

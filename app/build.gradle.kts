@@ -492,6 +492,18 @@ android {
         //   再按 ABI ⇒ Rust 资产不会被正式版用户看到；保留 prerelease 纪律是为了两条线在
         //   release 列表里始终清晰可分（2026-10-24 订正：此处原注释仍写「只按 ABI、不看 flavor」，
         //   与 pickAsset 现行为不符）。
+        // 2026-12-29 内核升级：GeckoView **158 → 162**（`162.0.20261218144139`）。
+        //   口径：product-details 当前 Release = 162.0.2（Beta=163.0b7、Nightly=164.0a1），
+        //   maven-metadata `<release>` = 162.0.20261218144139 ⇒ 取 162 最新构建。官方性核对：
+        //   公布 sha1（`a90708b8…`）/md5（`721d9218…`）与缓存 AAR 逐字相同；AAR 内 libxul.so
+        //   自报构建号 20261218144139 且含 `rv:162`（`rv:158` 0 处）。
+        //   升级面复核：对 12 个实际引用类及其同前缀类（共 268 / 269 个）做 `javap -public`
+        //   对比，仅新增 24 行（PiP 回调、滚动截屏、信用卡安全码开关、proguardUuid 等），
+        //   无删除/改签名（`GeckoRuntime$LifecycleListener` 改实现子接口 DefaultLifecycleObserver）；
+        //   assertOnUiThread 引用两版同 74 处、`open` 首指令仍为 assertOnUiThread、
+        //   "result is already complete" 文案不变；omni.ja 的 greprefs 主机清单、安全浏览
+        //   19 条 pref、geckoview-prefs.js 与 158 逐字一致 ⇒ `POLICY_VERSION` 维持 23。
+        //   导出面仍为 3 组件（与 EXPECTED_EXPORTED 一致）。本轮只验证 coreKotlin 线。
         versionCode = 42
         versionName = "2.3.0"
         // 仪器测试（2026-10-19 加回）：`app/src/androidTestCoreRust` 下有一道 JNI 边界断言

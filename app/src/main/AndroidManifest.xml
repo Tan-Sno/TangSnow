@@ -151,6 +151,8 @@
             `tools/verify_release.py` 的 `EXPECTED_EXPORTED` 已同步。下面这条 `tools:node="merge"`
             规则**保留**作防御 —— 内核哪天真把它放回来，收口会自动重新生效，而门禁 ⑨ 会当场红、
             提醒复核。**不要**改成 `tools:node="remove"`（那会废掉这层防御）。
+            **2026-12-29 复核**：GeckoView 162 仍无该 provider（arm64 debug 实测导出面 3 项，
+            与 `EXPECTED_EXPORTED` 一致）。
         -->
         <provider
             android:name="org.mozilla.gecko.GeckoClipboardContentProvider"

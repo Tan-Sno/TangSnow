@@ -11,7 +11,7 @@
 
 ## 1. One-line positioning
 
-**A privacy-first Android browser with fully local data.** Rendering uses Mozilla GeckoView (158);
+**A privacy-first Android browser with fully local data.** Rendering uses Mozilla GeckoView (162);
 business logic ships as either pure Kotlin or Rust (JNI bridge), selected by build flavor.
 
 ## 2. Repository layout
@@ -45,7 +45,7 @@ release task fails outright when credentials are missing (see §10, the three si
 ├───────────────────────────────────────────────┤
 │ Extensions/update  extension/ · update/        │
 ├───────────────────────────────────────────────┤
-│ Engine layer    GeckoView 158 (libxul.so, separate process)│ Mozilla MPL 2.0
+│ Engine layer    GeckoView 162 (libxul.so, separate process)│ Mozilla MPL 2.0
 └───────────────────────────────────────────────┘
         ↑ the `core` flavor decides the IMPLEMENTATION LANGUAGE of business logic (Kotlin / Rust-JNI)
 ```
