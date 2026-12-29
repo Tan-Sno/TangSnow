@@ -504,13 +504,12 @@ android {
         //   "result is already complete" 文案不变；omni.ja 的 greprefs 主机清单、安全浏览
         //   19 条 pref、geckoview-prefs.js 与 158 逐字一致 ⇒ `POLICY_VERSION` 维持 23。
         //   导出面仍为 3 组件（与 EXPECTED_EXPORTED 一致）。本轮只验证 coreKotlin 线。
-        // 2.3.1（2026-12-30）：**自 2.3.0 以来的累积修复版本**（v2.3.0 tag 之后 16 笔），
+        // 2.3.1（2026-12-30）：**自 2.3.0 以来的累积修复版本**（v2.3.0 tag 之后陆续合入），
         //   内核 158 → 162、AGP 9.5.1。① 内核 GeckoView 158 → 162（`162.0.20261218144139`，见上）；
         //   ② 健壮性修复：内核创建失败后的连环崩溃、网页全屏按返回退全屏、会话快照写侧自检、
         //   扫码 `host:port` 误判 scheme 与扫码结果 `file:` 死按钮、扩展安装两阶段与取消归因、
         //   含 emoji 书签搜索（按码点预筛）、崩溃日志脱敏顺序、Android 13+ 语言设置不被覆盖、
-        //   上传选择器 `accept` 翻译等；③ 门禁：水印/署名扫描接入 CI 与 verify_release ⑬
-        //   （自检 27 项）；④ 文档与注释口径修正（文本盘点轮）。
+        //   上传选择器 `accept` 翻译等；③ 文档与注释口径修正（文本盘点轮）。
         //   **versionCode 43（ABI 派生 431/432/433）**。`POLICY_VERSION` 维持 23（内核升级未改出网披露面）。
         versionCode = 43
         versionName = "2.3.1"
